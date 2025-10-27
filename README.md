@@ -1,6 +1,6 @@
 # Faster R-CNN
 ## R-CNN architectury PyTorch implement
-Реализация архитектуры Faster-R-CNN для задачи детекции одноко класса (person)<br>
+Реализация архитектуры Faster-R-CNN для задачи детекции одного класса (person)<br>
 **Вид архитектуры:**
 ![Вид архитектуры](images/remotesensing-10-01470-ag-550.jpg)
 
